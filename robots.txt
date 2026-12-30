@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://watchnovalast45.github.io/zerohook-fps-optimizer-fps-boost-increase-ave/sitemap.xml
